@@ -49,6 +49,19 @@ do simulate_tb2.do
 
 Compare the waveforms with the table. These macros display results for inspection; they do not automatically grade the outputs. In all three flip-flop tests, D falls at 60 ns and Q stays high until the rising clock edge at 65 ns.
 
+## Documentation
+
+The following reports describe the automation procedures, Tcl scripts, simulation results and waveform analysis for each project.
+
+All reports are written in Portuguese.
+
+| Project | Documentation |
+|---------|---------------|
+| Project 1 — Half Adder | [View PDF](./docs/project_1_half_adder.pdf) |
+| Project 2 — 4-bit Adder | [View PDF](./docs/project_2_four_bit_adder.pdf) |
+| Project 3 — D Flip-Flop | [View PDF](./docs/project_3_d_flip_flop.pdf) |
+
+
 ## Credits
 
 VHDL teaching examples by Professor Ney Calazans. Quartus II and ModelSim-Altera tutorial adaptation: Valentina Ragnini. Project 3 uses the same stimuli as TB1 in the two additional testbenches to compare the three architectures.
